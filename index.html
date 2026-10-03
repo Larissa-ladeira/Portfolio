@@ -1,870 +1,665 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Larissa Ladeira | Portfólio</title>
-    <link rel="stylesheet" href="style.css?v=20">
-    <link rel="shortcut icon" href="favicon.svg" type="image/svg">
+    <title>Larissa Ladeira — Analista e Desenvolvedora de Sistemas</title>
+    <meta name="description" content="Portfólio de Larissa Ladeira, estudante de Análise e Desenvolvimento de Sistemas. Projetos em front-end, back-end, automação e aplicações mobile com PHP, JavaScript, Python e Java.">
+    <meta name="author" content="Larissa Ladeira">
+    <meta name="theme-color" content="#0b0912">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Larissa Ladeira — Analista e Desenvolvedora de Sistemas">
+    <meta property="og:description" content="Projetos em front-end, back-end, automação e aplicações mobile. PHP, JavaScript, Python, Java, MySQL.">
+    <meta property="og:image" content="imagem/perfil.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="imagem/perfil.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-<head>
+    <link rel="stylesheet" href="style.css?v=29">
+</head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo">Larissa</div>
+    <a class="skip-link" href="#Home">Pular para o conteúdo</a>
 
-        <!-- Ícone hamburger -->
-        <div class="menu-hamburger" id="hamburger">
-            <i class="fa-solid fa-bars"></i>  
-        </div>              
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header id="site-header">
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#Home" class="brand" aria-label="Larissa Ladeira — início">
+                <span class="brand-mark" aria-hidden="true">LL</span>
+                <span class="brand-name">Larissa Ladeira</span>
+            </a>
+
+            <button class="nav-toggle" id="hamburger" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
 
             <div class="menu" id="nav-menu">
-                <a href="#Home">Home</a>
-                <a href="#skills">Skills</a>
-                <a href="#formacao">Formação</a>
-                <a href="#projetos">Projetos</a>
-            </div>
+                <a href="#Home" class="nav-link">Início</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#formacao" class="nav-link">Formação</a>
+                <a href="#projetos" class="nav-link">Projetos</a>
+                <a href="#contato" class="nav-link">Contato</a>
 
-            <button id="theme-toggle" title="Alternar tema">
-                <i class="fa-solid fa-moon"></i>
-            </button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema claro e escuro">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                </button>
+            </div>
         </nav>
     </header>
 
     <main>
-        <section id="Home">
-            <div class="heroi"> 
-                <div class="container"> 
-                    <h3>Olá, eu sou a</h3>
-                    <h1>Larissa <span>Ladeira</span></h1>
-                    <h2>Estudante de <span>ADS</span></h2>
+        <!-- ============================ HERO ============================ -->
+        <section id="Home" class="surface-dark hero">
+            <div class="glow glow-a" aria-hidden="true"></div>
+            <div class="grid-lines" aria-hidden="true"></div>
 
-                    <p>
-                        No curso de ADS tenho me dedicado intensamente à <strong>criação de sites completos</strong>, desenvolvendo projetos que unem 
-                        <strong>front-end</strong> moderno e intuitivo com <strong>banco de dados</strong>.
+            <div class="hero-inner wrap">
+                <div class="hero-copy">
+                    <p class="status" data-reveal>
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Disponível para oportunidades e projetos
                     </p>
-                    
-                    <p>
-                        Domino <strong>MySQL</strong> para criação de bancos de dados, modelagem, consultas avançadas e integração com aplicações web. 
-                        No front-end, aplico HTML, CSS e JavaScript para construir interfaces responsivas, funcionais e com ótima experiência do usuário.
+
+                    <p class="eyebrow" data-reveal>Olá, eu sou a</p>
+
+                    <h1 class="hero-title" data-reveal>
+                        Larissa<br>
+                        <span class="grad">Ladeira</span>
+                    </h1>
+
+                    <p class="hero-role" data-reveal>
+                        Estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>,
+                        desenvolvendo produtos web completos — do front-end ao banco de dados.
                     </p>
-                    
-                    <p>
-                        Vamos conectar? Estou aberta a oportunidades e novos desafios!
-                    </p>
-                    
-                    
-                    <div class="medias">
-                        <a href="https://www.linkedin.com/in/larissa-cristina-ladeira-099062209/" target="_blank">
-                            <i class="fa-brands fa-linkedin"></i>
+
+                    <div class="hero-actions" data-reveal>
+                        <a href="#projetos" class="btn btn-primary">
+                            Ver projetos
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
-                        <a href="https://github.com/Larissa-ladeira?tab=repositories" target="_blank">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
+                        <a href="#contato" class="btn btn-ghost">Vamos conversar</a>
                     </div>
-                    <a href="mailto:larissaladeira42@gmail.com" class="btn">Meu Contato</a>
+
+                    <ul class="hero-stats" data-reveal>
+                        <li><strong>10</strong><span>projetos</span></li>
+                        <li><strong>12</strong><span>tecnologias</span></li>
+                        <li><strong>8</strong><span>certificações</span></li>
+                    </ul>
                 </div>
 
-                <div class="image">
-                    <div class="circle">
-                        <img src="imagem/perfil.jpg" alt="Foto de perfil de Larissa Ladeira">
+                <div class="hero-media" data-reveal>
+                    <div class="portrait">
+                        <img src="imagem/perfil.jpg" alt="Retrato de Larissa Ladeira" width="600" height="750">
+                    </div>
+
+                    <div class="float-card fc-1">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                        <div>
+                            <strong>Front-end &amp; Back-end</strong>
+                            <span>HTML, CSS, JS, PHP, Python</span>
+                        </div>
+                    </div>
+
+                    <div class="float-card fc-2">
+                        <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                        <div>
+                            <strong>10 projetos</strong>
+                            <span>publicados no GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#skills" class="scroll-hint" aria-label="Rolar para a próxima seção">
+                <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <!-- ============================ SKILLS ============================ -->
+        <section id="skills" class="surface-light">
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="wrap">
+                <header class="section-head" data-reveal>
+                    <p class="section-tag">Capacidades</p>
+                    <h2>Minhas skills</h2>
+                    <p class="section-lead">
+                        Stack principal que utilizo nos projetos — do front-end ao back-end,
+                        incluindo automação e tratamento de dados.
+                    </p>
+                </header>
+
+                <div class="skill-group" data-reveal>
+                    <div class="skill-group-head">
+                        <i class="fa-solid fa-display" aria-hidden="true"></i>
+                        <h3>Front-end</h3>
+                    </div>
+
+                    <div class="skill-container">
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML 5</span>
+                                <span class="porcent">90%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="90"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS 3</span>
+                                <span class="porcent">80%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="80"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
+                                <span class="porcent">75%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="75"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-reveal>
+                    <div class="skill-group-head">
+                        <i class="fa-solid fa-server" aria-hidden="true"></i>
+                        <h3>Back-end &amp; Dados</h3>
+                    </div>
+
+                    <div class="skill-container">
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-php" aria-hidden="true"></i>PHP 8+</span>
+                                <span class="porcent">85%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="85"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-solid fa-database" aria-hidden="true"></i>MySQL</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-solid fa-plug" aria-hidden="true"></i>API REST</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-reveal>
+                    <div class="skill-group-head">
+                        <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                        <h3>Automação &amp; Ferramentas</h3>
+                    </div>
+
+                    <div class="skill-container">
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-playwright" aria-hidden="true"></i>Playwright</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-solid fa-file-excel" aria-hidden="true"></i>Excel / XLSX</span>
+                                <span class="porcent">80%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="80"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git &amp; GitHub</span>
+                                <span class="porcent">80%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="80"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-js" aria-hidden="true"></i>Pandas / Openpyxl</span>
+                                <span class="porcent">65%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="65"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-reveal>
+                    <div class="skill-group-head">
+                        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                        <h3>Frameworks &amp; Tecnologias Adicionais</h3>
+                    </div>
+
+                    <div class="skill-container">
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-vuejs" aria-hidden="true"></i>Vue.js</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-solid fa-code" aria-hidden="true"></i>TypeScript</span>
+                                <span class="porcent">70%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="70"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-brands fa-microsoft" aria-hidden="true"></i>C#</span>
+                                <span class="porcent">65%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="65"></div></div>
+                        </div>
+
+                        <div class="item">
+                            <div class="info">
+                                <span class="nome"><i class="fa-solid fa-server" aria-hidden="true"></i>ASP.NET</span>
+                                <span class="porcent">65%</span>
+                            </div>
+                            <div class="barra"><div class="progresso" data-width="65"></div></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-    <!--seção skills-->
 
-            <section id="skills">
+        <!-- ============================ FORMAÇÃO ============================ -->
+        <section id="formacao" class="surface-dark">
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="glow glow-b" aria-hidden="true"></div>
 
-                <h2><i class="fa-solid fa-brain"></i>Minhas Skills</h2>
+            <div class="wrap">
+                <header class="section-head" data-reveal>
+                    <p class="section-tag">Trajetória</p>
+                    <h2>Formação</h2>
+                    <p class="section-lead">
+                        Curso técnico em andamento e certificações que sustentam a base técnica
+                        dos projetos publicados aqui.
+                    </p>
+                </header>
 
+                <ol class="timeline" id="timeline"></ol>
+            </div>
+        </section>
 
-                <div class="skill-container">
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-html5"></i>
-                                HTML 5
-                            </span>
-                            <span class="porcent">
-                                90%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 90%;"></div>
-                        </div>
-                    </div>
+        <!-- ============================ PROJETOS ============================ -->
+        <section id="projetos" class="surface-light">
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="wrap">
+                <header class="section-head" data-reveal>
+                    <p class="section-tag">Portfólio</p>
+                    <h2>Projetos</h2>
+                    <p class="section-lead">
+                        Sistemas completos e automações developed do zero — com código aberto
+                        e, na maioria, disponíveis online.
+                    </p>
+                </header>
 
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-css3-alt"></i>
-                                CSS 3
-                            </span>
-                            <span class="porcent">
-                                80%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 80%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-js"></i>
-                                JavaScript
-                            </span>
-                            <span class="porcent">
-                                75%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 75%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-python"></i>
-                                Python
-                            </span>
-                            <span class="porcent">
-                                70%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-database"></i>
-                                MySQL
-                            </span>
-                            <span class="porcent">
-                                70%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-plug"></i>
-                                API REST
-                            </span>
-                            <span class="porcent">
-                                70%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-git-alt"></i>
-                                Git & GitHub
-                            </span>
-                            <span class="porcent">
-                                80%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 80%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-robot"></i>
-                                Automação RPA
-                            </span>
-                            <span class="porcent">
-                                75%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 75%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-arrow-right-arrow-left"></i>
-                                ETL
-                            </span>
-                            <span class="porcent">
-                                60%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 60%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-python"></i>
-                                Pandas
-                            </span>
-                            <span class="porcent">
-                                65%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 65%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-python"></i>
-                                Openpyxl
-                            </span>
-                            <span class="porcent">
-                                70%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-brands fa-playwright"></i>
-                                Playwright
-                            </span>
-                            <span class="porcent">
-                                60%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 60%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-file-excel"></i>
-                                Automação de Excel
-                            </span>
-                            <span class="porcent">
-                                80%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 80%;"></div>
-                        </div>
-                    </div>
+                <div class="filtro-categoria" role="group" aria-label="Filtrar projetos por categoria">
+                    <button class="filtro-btn ativo" type="button" data-filter="all" aria-pressed="true">Todos</button>
+                    <button class="filtro-btn" type="button" data-filter="frontend" aria-pressed="false">Front-end</button>
+                    <button class="filtro-btn" type="button" data-filter="backend" aria-pressed="false">Back-end</button>
+                    <button class="filtro-btn" type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+                    <button class="filtro-btn" type="button" data-filter="app" aria-pressed="false">Aplicativos</button>
+                    <span class="filtro-count" id="filtro-count" aria-live="polite"></span>
                 </div>
-            </section>
 
-            <!--seção formação-->
-
-         <section id="formacao">
-                <h2><i class="fa-solid fa-graduation-cap"></i> Formação</h2>
-                <div id="formacao-container">
-
-
-                    <div class="curso">
-                        <p class="periodo">2024 - 2026</p>
-                        <h3 class="instituicao">Anhaguera</h3>
-                        <p class="titulacao">Análise e Desenvolvimento de Sistemas</p>
-                    </div>
-
-                    <div class="curso">
-                        <p class="periodo">2024 - 2025</p>
-                        <h3 class="instituicao">Udemy</h3>
-                        <p class="titulacao">Lógica de Programação</p>
-                    </div>
-
-                    <div class="curso">
-                        <p class="periodo">2021 - 2022</p>
-                        <h3 class="instituicao">Senac</h3>
-                        <p class="titulacao">Pacote Office - Intermediário</p>
-                    </div>
-
-
-                    <div class="curso">
-                        <p class="periodo">2024 - 2025</p>
-                        <h3 class="instituicao">Curso em Video</h3>
-                        <p class="titulacao">MySQL</p>
-                    </div>
-               
-
-                    <div class="curso">
-                        <p class="periodo">2025 - 2025</p>
-                        <h3 class="instituicao">Curso em Video</h3>
-                        <p class="titulacao">HTML5 e CSS3</p>
-                    </div>
-                
-                    <div class="curso">
-                        <p class="periodo">2025 - 2026</p>
-                        <h3 class="instituicao">Curso em Video</h3>
-                        <p class="titulacao">JavaScript</p>
-                    </div>
-
-                    <div class="curso">
-                        <p class="periodo">2026 - Atualmente</p>
-                        <h3 class="instituicao">Udemy</h3>
-                        <p class="titulacao">Python</p>
-                    </div>
-
-                    <div class="curso">
-                        <p class="periodo">2026 - Atualmente</p>
-                        <h3 class="instituicao">Udemy</h3>
-                        <p class="titulacao">Power BI</p>
-                    </div>
-    </div>
-
-    </section>
-
-    <!--seção projetos -->
-    <!-- Seção Projetos -->
-        <section id="projetos">
-            <h2><i class="fa-solid fa-trowel-bricks"></i> Projetos</h2>
-
-            <div class="filtro-categoria">
-                <button class="filtro-btn ativo" data-filter="all">Todos</button>
-                <button class="filtro-btn" data-filter="frontend">Front-end</button>
-                <button class="filtro-btn" data-filter="backend">Back-end</button>
-                <button class="filtro-btn" data-filter="fullstack">Full Stack</button>
-                <button class="filtro-btn" data-filter="app">Aplicativos</button>
-            </div>
-
-            <div id="projeto-wrapper" class="stack-container">
-
-    <!-- Projeto 1: Sistema CRM -->
-
-<div class="projeto-flip" data-category="fullstack">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/CRM-grande.png" alt="Sistema CRM" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p> 
-                <h3 class="titulo">💼 Sistema CRM - Gestão de Clientes e Serviços</h3>
-                <p>Sistema web completo para gerenciamento de clientes, serviços e controle financeiro. Desenvolvido com foco em produtividade, organização e análise de dados em tempo real.</p>
-                
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-
-                   
-                    <img src="imagem/CRM-Dashboard.png" alt="Clientes CRM" class="foto-expandida">
-                    
-
-                    <p><strong>O projeto demonstra competências completas em desenvolvimento full stack e construção de sistemas reais:</strong></p>
-
-                    <p><strong>Autenticação Segura com JWT:</strong> Implementação de login com geração de token e controle de acesso às rotas protegidas.</p>
-
-                    <p><strong>Dashboard Analítico:</strong> Gráficos interativos (Chart.js) com dados em tempo real para análise de serviços e faturamento.</p>
-
-                    <p><strong>Gerenciamento de Clientes:</strong> Cadastro, listagem, busca e visualização detalhada com histórico completo.</p>
-
-                    <p><strong>Controle Financeiro:</strong> Registro de pagamentos, cálculo automático de valores recebidos e pendentes.</p>
-
-                    <p><strong>Segurança com PIN:</strong> Proteção adicional para acesso a dados sensíveis dentro do sistema.</p>
-
-                    <p><strong>UX Moderna:</strong> Interface com modo escuro, navegação fluida e organização intuitiva.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>JavaScript</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>API REST</span>
-                        <span>JWT</span>
-                        <span>Chart.js</span>
-                    </div>
-                    
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px;">
-                        <!-- Botão GitHub -->
-                        <a href="https://github.com/Larissa-ladeira/Sistema-CRM-Gestao-de-Clientes-e-Servicos" target="_blank" class="btn-github">
-                            <i class="fa-brands fa-github"></i> Ver Código
-                        </a>
-
-                        <!-- Botão Projeto Online -->
-                        <a href="https://crm-cdastro-funcionarios.onrender.com/" target="_blank" class="btn-demo">
-                            🚀 Ver Projeto Online
-                        </a>
-                    </div>
-
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-    <!-- Projeto 1: Automação Python -->
-<div class="projeto-flip" data-category="backend">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/projeto-automação-playwright.png" alt="Automação Python" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p>
-                <h3 class="titulo">🤖 DataSync Bot: Playwright & Excel (XLSX)</h3>
-                <p>Automação RPA de alta performance para extração de dados e processamento offline com planilhas Excel.</p>
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-                    <img src="imagem/projeto-automação-playwright.png" alt="Automação Python" class="foto-expandida">
-                    
-                    <p><strong>⚙️ Web Scraping Avançado:</strong> 
-                    Navegação com <strong>Playwright</strong> para extração de dados dinâmicos, lidando com autenticação e seletores complexos.</p>
-                    
-                    <p><strong>📂 Manipulação de Planilhas:</strong> 
-                    Integração com arquivos <code>.xlsx</code> usando <strong>Openpyxl</strong>, permitindo leitura e escrita de dados de forma local e veloz.</p>
-
-                    <p><strong>🔐 Segurança e Variáveis:</strong> 
-                    Gerenciamento de credenciais sensíveis através de <strong>Dotenv (.env)</strong>, garantindo que logins nunca fiquem expostos no código.</p>
-
-                    <p><strong>🧠 Lógica de Fluxo Crítico:</strong> 
-                    Sistema de tratamento de erros com <code>try/except</code>, formatação de dados e verificação de duplicidade na planilha para garantir integridade.</p>
-                    <p><strong>📺 Demonstração do Bot em Ação:</strong></p>
-                    <video src="imagem/Automação-Playwright.mp4" controls class="video-demo"></video>
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>Python 3</span>
-                        <span>Playwright</span>
-                        <span>Openpyxl</span>
-                        <span>Excel</span>
-                    </div>
-                    
-                    <a href="https://github.com/Larissa-ladeira/automacao-playwright" target="_blank" class="btn-github">
-                        <i class="fa-brands fa-github"></i> Ver Código no GitHub
-                    </a>
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-            
-    <!--seção projetos - projeto 02-->
-
-
-            <div class="projeto-flip" data-category="fullstack">
-                <div class="projeto-inner">
-                    
-                    <div class="projeto-frente">
-                        <img src="imagem/projet-formulario-atualizado.png" alt="Projeto 2" class="foto">
-                        <div class="projeto-info">
-                            <p class="periodo">2026</p> 
-                            <h3 class="titulo">🚀 Cadastro Cloud: Firebase & ViaCEP API</h3>
-                            <p>Sistema inteligente de gerenciamento de usuários com persistência de dados em nuvem e preenchimento automático de endereços via API externa.</p>
-                            
-                            <details class="projeto-verso">
-                                <summary>Saiba mais....</summary>
-                                <img src="imagem/projet-formulario-atualizado.png" alt="Projeto 2" class="foto-expandida">
-                                
-                                <p><strong>☁️ Persistência na Nuvem:</strong> 
-                                Integração total com o <strong>Firebase Firestore</strong>, garantindo que os dados sejam armazenados de forma segura e acessíveis de qualquer dispositivo em tempo real.</p>
-                                
-                                <p><strong>⚡ Atualização Live:</strong> 
-                                Utilização do método <code>onSnapshot</code> para monitorar o banco de dados, permitindo que a interface reflita mudanças instantaneamente sem Refresh.</p>
-
-                                <p><strong>📍 Automação de Endereço:</strong> 
-                                Consumo da <strong>API ViaCEP</strong> com JavaScript assíncrono (Async/Await) para otimizar a experiência do usuário, preenchendo campos de Rua e Cidade automaticamente.</p>
-
-                                <p><strong>🛡️ Lógica de Negócio:</strong> 
-                                Implementação de validações de campos obrigatórios, tratamento de erros para CEPs inexistentes e confirmação de exclusão de registros.</p>
-                                
-                                <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                                <div class="tech-tags">
-                                    <span>JavaScript (ES6+)</span>
-                                    <span>Firebase Firestore</span>
-                                    <span>Bootstrap 5</span>
-                                    <span>CSS3</span>
-                                    <span>ViaCEP API</span>
-                                </div>
-                                        
-                                <a href="https://larissa-ladeira.github.io/Cadastro-na-Nuvem-com-Firebase-e-ViaCEP/" target="_blank" class="btn-github">
-                                    <i class="fa-solid fa-globe"></i> Acesse o Site</a>
-                                
-                            </details>
+                <div class="project-grid" id="project-grid">
+                    <article class="project-card feature" data-category="fullstack" data-id="crm">
+                        <figure class="project-thumb">
+                            <img src="imagem/CRM-grande.png" alt="Sistema CRM - Gestão de Clientes e Serviços" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="crm" aria-label="Ver detalhes do Sistema CRM">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag fullstack">Full Stack</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">JWT</span>
+                                <span class="tag">Chart.js</span>
+                            </div>
+                            <h3 class="project-title">Sistema CRM — Gestão de Clientes e Serviços</h3>
+                            <p class="project-desc">Sistema web completo para clientes, serviços e controle financeiro com dashboard analítico.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Sistema-CRM-Gestao-de-Clientes-e-Servicos" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://crm-cdastro-funcionarios.onrender.com" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="project-card" data-category="backend" data-id="playwright">
+                        <figure class="project-thumb">
+                            <img src="imagem/projeto-automação-playwright.png" alt="DataSync Bot: Playwright e Excel" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="playwright" aria-label="Ver detalhes da automação">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag backend">Back-end</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Playwright</span>
+                                <span class="tag">Openpyxl</span>
+                            </div>
+                            <h3 class="project-title">DataSync Bot — Playwright &amp; Excel</h3>
+                            <p class="project-desc">Automação RPA para extração de dados com tratamento de duplicidades e uso de .env.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/automacao-playwright" target="_blank" rel="noopener" class="link">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="fullstack" data-id="cadastro-cloud">
+                        <figure class="project-thumb thumb-portrait" style="--art: url('imagem/projet-formulario-atualizado.png')">
+                            <img src="imagem/projet-formulario-atualizado.png" alt="Cadastro Cloud com Firebase e ViaCEP" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="cadastro-cloud" aria-label="Ver detalhes do Cadastro Cloud">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag fullstack">Full Stack</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">ViaCEP</span>
+                                <span class="tag">Bootstrap</span>
+                            </div>
+                            <h3 class="project-title">Cadastro Cloud — Firebase &amp; ViaCEP API</h3>
+                            <p class="project-desc">CRUD com Firestore, preenchimento automático de endereço via ViaCEP e atualização em tempo real.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Cadastro-na-Nuvem-com-Firebase-e-ViaCEP" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://larissa-ladeira.github.io/Cadastro-na-Nuvem-com-Firebase-e-ViaCEP/" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="frontend" data-id="minecraft">
+                        <figure class="project-thumb thumb-portrait" style="--art: url('imagem/projeto minecraft.png')">
+                            <img src="imagem/projeto minecraft.png" alt="Landing Page Um Filme Minecraft" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="minecraft" aria-label="Ver detalhes da landing page Minecraft">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag frontend">Front-end</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Responsivo</span>
+                            </div>
+                            <h3 class="project-title">Landing Page — Um Filme Minecraft</h3>
+                            <p class="project-desc">Landing page temática com semântica HTML5, CSS3 e layout responsivo.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Site-Minecraft" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://larissa-ladeira.github.io/Site-Minecraft/" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="frontend" data-id="encurtador">
+                        <figure class="project-thumb">
+                            <img src="imagem/encurtar-link.png" alt="Encurtador de Links com API TinyURL" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="encurtador" aria-label="Ver detalhes do encurtador">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag frontend">Front-end</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">API</span>
+                                <span class="tag">TinyURL</span>
+                            </div>
+                            <h3 class="project-title">Encurtador de Links — TinyURL API</h3>
+                            <p class="project-desc">Gera URLs curtas em tempo real com fetch, validação e UI moderna.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Encurtador-de-Links-com-API" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://larissa-ladeira.github.io/Encurtador-de-Links-com-API/" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="fullstack" data-id="conversor">
+                        <figure class="project-thumb">
+                            <img src="imagem/conversor-de-arquivos-atualizado.png" alt="TopConvert Pro - Conversor de Arquivos" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="conversor" aria-label="Ver detalhes do conversor">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag fullstack">Full Stack</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">JS</span>
+                                <span class="tag">PDF.js</span>
+                            </div>
+                            <h3 class="project-title">TopConvert Pro — Conversor de Arquivos</h3>
+                            <p class="project-desc">Híbrido: backend Python para PDFs complexos e conversão client-side para imagens/EPUB.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Conversor-de-arquivos" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://larissa-ladeira.github.io/Conversor-de-arquivos/" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="app" data-id="hamburgueria">
+                        <figure class="project-thumb thumb-portrait" style="--art: url('imagem/HamburgueriaZ-foto-pequena.png')">
+                            <img src="imagem/HamburgueriaZ-foto-pequena.png" alt="Hamburgueria Z - Pedidos Mobile" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="hamburgueria" aria-label="Ver detalhes do app Android">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag app">Aplicativo</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">Android</span>
+                                <span class="tag">XML</span>
+                            </div>
+                            <h3 class="project-title">Hamburgueria Z — Pedidos Mobile</h3>
+                            <p class="project-desc">App Android nativo com cálculo dinâmico, envio por e-mail e Material Design.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/HamburgueriaZ" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://github.com/Larissa-ladeira/HamburgueriaZ/releases/download/v1.0.0/HAMBURGUERIA.Z.apk" target="_blank" rel="noopener" class="link">Baixar APK</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="backend" data-id="cursophp">
+                        <figure class="project-thumb thumb-portrait" style="--art: url('imagem/CursoPHP.png')">
+                            <img src="imagem/CursoPHP.png" alt="Painel de Estudos - PHP Estruturado" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="cursophp" aria-label="Ver detalhes do painel PHP">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag backend">Back-end</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <h3 class="project-title">Painel de Estudos — PHP Estruturado</h3>
+                            <p class="project-desc">Módulos práticos com deploy online, lógica estruturada e UI com glassmorphism.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/CursoPHP" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://cursophplarissa.lovestoblog.com/index.php" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="fullstack" data-id="tarefas">
+                        <figure class="project-thumb thumb-portrait" style="--art: url('imagem/lista-tarefas.png')">
+                            <img src="imagem/lista-tarefas.png" alt="Lista de Tarefas Gamificada" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="tarefas" aria-label="Ver detalhes da lista gamificada">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag fullstack">Full Stack</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Docker</span>
+                            </div>
+                            <h3 class="project-title">Lista de Tarefas Gamificada</h3>
+                            <p class="project-desc">Sistema infantil com moedas, loja de prêmios, roleta, painel admin e OAuth Google.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/Lista-Tarefas" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="http://lrtarefas.gamer.gd" target="_blank" rel="noopener" class="link">Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="app" data-id="pyfinancas">
+                        <figure class="project-thumb">
+                            <img src="imagem/pyfinancas.png" alt="PyFinanças - Controle Financeiro Pessoal" loading="lazy" decoding="async">
+                            <figcaption class="project-overlay">
+                                <button class="btn btn-fab" type="button" data-open="pyfinancas" aria-label="Ver detalhes do PyFinanças">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <div class="project-meta">
+                            <div class="project-tags">
+                                <span class="tag app">Aplicativo</span>
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Supabase</span>
+                            </div>
+                            <h3 class="project-title">PyFinanças — Controle Financeiro Pessoal</h3>
+                            <p class="project-desc">Dashboard com dívidas (Snowball/Avalanche), investimentos, orçamentos, FCM e APK Android.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Larissa-ladeira/PyFinancas" target="_blank" rel="noopener" class="link">GitHub</a>
+                                <a href="https://pyfinancas-1.onrender.com/" target="_blank" rel="noopener" class="link">Demo</a>
+                                <a href="https://github.com/Larissa-ladeira/PyFinancas/raw/main/release/PyFinancas.apk" target="_blank" rel="noopener" class="link">Baixar APK</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
+
+                <p class="empty-state" id="empty-state" hidden>Nenhum projeto nesta categoria.</p>
             </div>
+        </section>
 
-        <!--Projeto 3-->
-            <div class="projeto-flip" data-category="frontend">
-                <div class="projeto-inner">
-                    <div class="projeto-frente">
-                        <img src="imagem/projeto minecraft.png" alt="Projeto 3" class="foto">
-                        <div class="projeto-info">
-                           <p class="periodo">2025</p> 
-                           <h3 class="titulo">🎥 Landing Page: Um Filme Minecraft</h3>
-                               <p>Este projeto é uma landing page temática desenvolvida para apresentar informações sobre o lançamento do live-action de Minecraft. O objetivo foi criar uma interface visualmente imersiva, utilizando as cores e a estética do jogo, enquanto aplicava conceitos fundamentais de desenvolvimento web front-end, como       <strong>semântica HTML5, estilização avançada com CSS3 e responsividade.
-                           </strong></p>
-<details class="projeto-verso">
-                             <summary>Saiba mais....</summary>
-                             <img src="imagem/projeto minecraft.png" alt="Projeto 3" class="foto-expandida">
-                     
-                                 <p>O projeto foi construído focando em uma estrutura limpa e na experiência do usuário (UX), destacando-se pelos seguintes pontos:</p>
+        <!-- ============================ CONTATO ============================ -->
+        <section id="contato" class="surface-dark cta-section">
+            <div class="section-diag " aria-hidden="true"></div>
+            <div class="glow glow-c" aria-hidden="true"></div>
 
-                                <p><strong>HTML5 Semântico:</strong> Utilização de tags como &lt;header&gt;, &lt; nav&gt;, &lt; mai&gt;, &lt; article&gt; e &lt; footer&gt; para garantir uma melhor indexação (SEO) e acessibilidade.</p>
-                                <p><strong>Design Visual Temático: </strong>Aplicação de uma paleta de cores baseada em tons de verde esmeralda e marrom, com gradientes lineares (linear-gradient) no cabeçalho e tipografia personalizada via Google Fonts (famílias Sriracha e Nunito Sans).</p>
-                                <p><strong>Responsividade:</strong> Implementação de Media Queries para adaptar o menu de navegação e as imagens em telas menores, garantindo que o conteúdo seja legível em dispositivos móveis.</p>
-                                <p><strong>Responsividade:</strong> Implementação de Media Queries para adaptar o menu de navegação e as imagens em telas menores, garantindo que o conteúdo seja legível em dispositivos móveis.</p>
-                                <p><strong>Layout Moderno:</strong>Uso de Flexbox para centralizar elementos e organizar o sistema de navegação de forma equilibrada.</p>
-                                <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                                <div class="tech-tags">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>Google Fonts</span>
-                                </div>
-                                <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px;">
-                                    <a href="https://github.com/Larissa-ladeira/Site-Minecraft" target="_blank" class="btn-github">
-                                        <i class="fa-brands fa-github"></i> Ver Código
-                                    </a>
-                                    <a href="https://larissa-ladeira.github.io/Site-Minecraft/" target="_blank" class="btn-demo">
-                                        🚀 Ver Projeto Online
-                                    </a>
-                                </div>
-                        </details>
-                    </div>
+            <div class="wrap cta-inner" data-reveal>
+                <p class="section-tag">Contato</p>
+                <h2>Vamos construir algo juntos?</h2>
+                <p class="section-lead">
+                    Busco uma oportunidade na área de desenvolvimento onde possa contribuir
+                    com o que já construí e continuar aprendendo.
+                </p>
+
+                <div class="cta-actions">
+                    <a href="mailto:larissaladeira42@gmail.com" class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        larissaladeira42@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/larissa-cristina-ladeira-099062209/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        LinkedIn
+                    </a>
                 </div>
-            </div>
-        </div>
-        <!--Projeto 4-->
-                   <div class="projeto-flip" data-category="frontend">
-                <div class="projeto-inner">
-                    <div class="projeto-frente">
-                        <img src="imagem/encurtar-link.png" alt="Projeto 4" class="foto">
-                        <div class="projeto-info">
-                           <p class="periodo">2026</p> 
-                           <h3 class="titulo">🔗 Encurtador de Links com API – TinyURL</h3>
-                               <p>Aplicação web desenvolvida para gerar URLs curtas em tempo real por meio da integração com uma API externa. O projeto utiliza JavaScript para validação de dados, requisições assíncronas e manipulação do DOM, aliado a um layout moderno com efeitos visuais e design responsivo construído com HTML5 e CSS3.</p>
-<details class="projeto-verso">
-                             <summary>Saiba mais....</summary>
-                             <img src="imagem/encurtar-link.png" alt="Projeto 4" class="foto-expandida">
-                     
-                                 <p><strong>O projeto foi desenvolvido com foco em usabilidade, estética moderna e integração com serviços externos, destacando os seguintes pontos: </strong></p>
 
-                                <p><strong>Consumo de API Externa:</strong> Integração com o serviço TinyURL por meio de requisições HTTP utilizando <code>fetch()</code>, permitindo encurtar links dinamicamente.</p> <p><strong>Validação de Dados:</strong> Verificação da existência da URL antes do envio, além de tratamento de erros para falhas de conexão ou respostas inválidas da API.</p> <p><strong>Manipulação do DOM:</strong> Atualização do campo de entrada com a URL encurtada e seleção automática do texto para facilitar a cópia.</p> <p><strong>Design Moderno:</strong> Interface inspirada em estilos futuristas com glassmorphism, bordas iluminadas, gradientes radiais e sombras suaves, utilizando variáveis CSS para padronização das cores.</p> <p><strong>Responsividade:</strong> Uso de Flexbox e Media Queries para adaptar o layout a diferentes tamanhos de tela, garantindo boa experiência em dispositivos móveis.</p> <p><strong>Boas Práticas:</strong> Organização do código, separação entre estrutura (HTML), estilos (CSS) e lógica (JavaScript), além de foco em acessibilidade visual e clareza na interação.</p>
-                                <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                                <div class="tech-tags">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>JavaScript</span>
-                                    <span>TinyURL API</span>
-                                </div>
-                                <a href="https://larissa-ladeira.github.io/Encurtador-de-Links-com-API/" target="_blank" class="btn-github"><i class="fa-solid fa-globe"></i> Acesse o Site</a>
-                            
-                        </details>
-                    </div>
-                </div>
-            </div>
-            </div>
-
-                <!-- Projeto 5 -->
-
-            <div class="projeto-flip" data-category="fullstack">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/conversor-de-arquivos-atualizado.png" alt="TopConvert Pro" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p>
-                <h3 class="titulo">📄 TopConvert Pro – Conversor de Arquivos</h3>
-                <p>Plataforma robusta de conversão que combina o poder do <strong>processamento local</strong> com um <strong>backend especializado em Python</strong>. Desenvolvida para lidar desde simples imagens até documentos complexos que exigem alta precisão de layout.</p>
-                
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-                    <img src="imagem/conversor-de-arquivos-atualizado.png" alt="TopConvert Pro" class="foto-expandida">
-                    
-                    <p><strong>Destaques da Arquitetura:</strong></p>
-
-                    <p><strong>Backend em Python (API):</strong> Implementação de um servidor para processamento pesado, utilizando bibliotecas especializadas para realizar a conversão de <code>PDF para DOCX/XLSX</code>. O backend garante que estruturas de tabelas e parágrafos sejam preservadas com precisão profissional.</p>
-
-                    <p><strong>Integração Híbrida:</strong> Uso de <code>Fetch API</code> e <code>FormData</code> para comunicação assíncrona entre o front-end e o servidor Python, permitindo que o usuário continue interagindo com a página enquanto o documento é processado.</p>
-
-                    <p><strong>Conversão Client-Side:</strong> Mantém a agilidade para conversões de imagens e PDF para EPUB diretamente no navegador via <code>jsPDF</code> e <code>PDF.js</code>, otimizando o uso de recursos e garantindo privacidade.</p>
-
-                    <p><strong>Processamento de Dados:</strong> Manipulação avançada de <strong>Blobs</strong> e <strong>ArrayBuffers</strong> para gerenciar o tráfego de arquivos binários entre o cliente e o servidor de forma eficiente.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>Python (Backend)</span>
-                        <span>JavaScript (ES6+)</span>
-                        <span>APIs REST</span>
-                        <span>jsPDF / PDF.js</span>
-                        <span>CSS Grid/Flexbox</span>
-                    </div>
-                    
-                    <a href="https://larissa-ladeira.github.io/Conversor-de-arquivos/" target="_blank" class="btn-github">
-                        <i class="fa-solid fa-globe"></i> Acesse o Site
-                    </a>
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-         <!--Projeto 6-->
-<div class="projeto-flip" data-category="app">
-     <div class="projeto-inner">
-         <div class="projeto-frente">
-             <img src="imagem/HamburgueriaZ-foto-pequena.png" alt="Hamburgueria Z" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p> 
-                <h3 class="titulo">🍔 Hamburgueria Z - Pedidos Mobile</h3>
-                <p>Aplicativo Android nativo para gestão e personalização de pedidos de lanches. Desenvolvido para oferecer uma experiência intuitiva de escolha, com cálculos de preços em tempo real e integração com serviços de comunicação do dispositivo.</p>
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-                    <div class="foto-HamburgueriaZ">
-                        <img src="imagem/HamburgueriaZ.png" alt="Detalhes App" class="foto-expandida">
-                        <img src="imagem/HamburgueriaZ-gmail.png" alt="Detalhes App" class="foto-expandida" >
-                    </div>
-
-                    
-                    <p><strong>O projeto demonstra competências sólidas em desenvolvimento Android nativo e lógica de programação Java:</strong></p>
-
-                    <p><strong>Interface Material Design:</strong> Uso de MaterialCardView para seleção visual de produtos, TextInputLayout para entradas de texto modernas e botões interativos com feedback visual.</p>
-
-                    <p><strong>Cálculo Dinâmico em Tempo Real:</strong> Lógica em Java que processa automaticamente o valor total do pedido conforme o usuário seleciona adicionais (Bacon, Queijo, Onion Rings) e ajusta quantidades.</p>
-
-                    <p><strong>Integração com Android Intents:</strong> Sistema de fechamento de pedido que gera um resumo detalhado e utiliza o protocolo ACTION_SENDTO para exportar os dados via e-mail diretamente do smartphone.</p>
-
-                    <p><strong>Componentes de UI Complexos:</strong> Implementação de ScrollView para garantir acessibilidade em telas menores e HorizontalScrollView para navegação fluida entre os destaques do cardápio.</p>
-
-                    <p><strong>Boas Práticas de Desenvolvimento:</strong> Organização de código em métodos reutilizáveis, gerenciamento de estados de componentes e uso de recursos externos (strings.xml e colors.xml) para fácil manutenção.</p>
-
-                    <p><strong>Ferramentas:</strong> Desenvolvido no Android Studio utilizando Java e XML, testado em dispositivos físicos e emuladores para garantir performance e responsividade nativa.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>Java</span>
-                        <span>Android SDK</span>
-                        <span>XML</span>
-                        <span>Material Design</span>
-                    </div>
-                    
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px; justify-content: center;">
-                        <a href="https://github.com/Larissa-ladeira/HamburgueriaZ" target="_blank" class="btn-github">
-                            <i class="fa-brands fa-github"></i> Ver Código
+                <ul class="social-row">
+                    <li>
+                        <a href="https://www.linkedin.com/in/larissa-cristina-ladeira-099062209/" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
                         </a>
-                        <a href="https://github.com/Larissa-ladeira/HamburgueriaZ/releases/download/v1.0.0/HAMBURGUERIA.Z.apk" target="_blank" class="btn-demo" style="background:#16a34a;">
-                            📲 Baixar APK
+                    </li>
+                    <li>
+                        <a href="https://github.com/Larissa-ladeira?tab=repositories" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
                         </a>
-                    </div>
-                </details>
+                    </li>
+                    <li>
+                        <a href="mailto:larissaladeira42@gmail.com">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i> E-mail
+                        </a>
+                    </li>
+                </ul>
             </div>
-        </div>
-    </div>
-</div>
-
-
-        <!--Projeto 7-->
-<div class="projeto-flip" data-category="backend">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/CursoPHP.png" alt="Painel de Estudos PHP" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p> 
-                <h3 class="titulo">🐘 Painel de Estudos - PHP Estruturado</h3>
-                <p>Plataforma de estudos prática com deploy em servidor real, explorando lógica de programação estruturada em PHP, controle de fluxo e integração com front-end moderno.</p>
-
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-
-                    <img src="imagem/CursoPHP.png" alt="Painel de Estudos PHP" class="foto-expandida">
-
-                    <p><strong>O projeto demonstra competências sólidas em desenvolvimento Back-End estruturado e organização de projetos web:</strong></p>
-
-                    <p><strong>Deploy Dinâmico Online:</strong> Hospedagem configurada com sucesso em servidor de produção PHP, permitindo o processamento real de scripts lógicos e acesso público global.</p>
-
-                    <p><strong>Estruturas de Controle e Lógica:</strong> Implementação prática de fluxos condicionais complexos (If/Else aninhados) e estruturas de seleção (Switch/Case com controle de break) para tomadas de decisão no código.</p>
-
-                    <p><strong>Modularização e Arquitetura de Pastas:</strong> Organização modular do projeto dividida em diretórios independentes para cada módulo de exercício, facilitando a escalabilidade, manutenção e legibilidade do código-fonte.</p>
-
-                    <p><strong>Integração Front-End Moderno:</strong> Interface construída com técnicas avançadas de CSS, incluindo layout responsivo baseado em CSS Grid/Flexbox, efeitos de transparência estilo Glassmorphism e estilização de badges indicativas.</p>
-
-                    <p><strong>Boas Práticas de Configuração:</strong> Gerenciamento de ambiente web com versionamento Git bem estruturado, ignorando arquivos desnecessários através do .gitignore e preparando a base para futures integrações com bancos de dados.</p>
-
-                    <p><strong>Ferramentas:</strong> Desenvolvido utilizando VS Code, testado em ambiente local e homologado diretamente em servidor de hospedagem com suporte nativo a PHP 8+.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>PHP 8+</span>
-                        <span>HTML5</span>
-                        <span>CSS3 (Glassmorphism)</span>
-                        <span>Git & GitHub</span>
-                        <span>Web Hosting / Deploy</span>
-                    </div>     
-
-          
-                    
-                    <!-- Link para o seu repositório onde está o código e o APK -->
-                    <a href="https://github.com/Larissa-ladeira/CursoPHP" target="_blank" class="btn-github">
-                        <i class="fa-brands fa-github"></i> Ver Repositório & APK
-                    </a>
-
-                    <!-- Botão Projeto Online -->
-                    <a href="https://cursophplarissa.lovestoblog.com/index.php" target="_blank" class="btn-demo">
-                    🚀 Ver Projeto Online
-                    </a>
-
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-
-
-
-
-
-
-    <!-- Projeto 8: Lista-Tarefas -->
-<div class="projeto-flip" data-category="fullstack">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/lista-tarefas.png" alt="Lista de Tarefas" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p> 
-                <h3 class="titulo">📋 Lista de Tarefas Gamificada - Gestão Infantil</h3>
-                <p>Sistema web completo para gerenciamento de tarefas infantis com sistema de moedas, loja de prêmios e painel administrativo. Desenvolvido em PHP com MySQL e Docker.</p>
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-                    <img src="imagem/lista-tarefas.png" alt="Lista de Tarefas" class="foto-expandida">
-
-                    <p><strong>O projeto transforma tarefas domésticas em uma experiência gamificada para crianças:</strong></p>
-
-                    <p><strong>Sistema de Moedas e Gamificação:</strong> Crianças ganham moedas ao completar tarefas, com progressão por níveis (Plantinha, Filhote, Estrela, Fogo, Forte, Campeão) e metas de economia.</p>
-
-                    <p><strong>Loja de Prêmios e Roleta:</strong> 6 faixas de premiação (150 a 1100 moedas) com prêmios fixos em dinheiro e uma roleta de sorteios com recompensas aleatórias animadas.</p>
-
-                    <p><strong>Painel Administrativo:</strong> Gestão completa de tarefas por criança/dia da semana, controle de moedas (bônus/multas), aprovação de sugestões e extrato financeiro detalhado.</p>
-
-                    <p><strong>Autenticação e Segurança:</strong> Login com sessão PHP, suporte a Google OAuth 2.0, tokens "Lembrar-me" e proteção CSRF em todos os formulários.</p>
-
-                    <p><strong>Temas Personalizados:</strong> Cada criança possui tema visual único (Forsaken, Princesa, Neutro) com cores, imagens de fundo e foto de perfil customizáveis.</p>
-
-                    <p><strong>Sistema de Mensagens:</strong> Comunicação integrada entre crianças e administrador com notificações em tempo real.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>PHP 8+</span>
-                        <span>MySQL</span>
-                        <span>JavaScript</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>Docker</span>
-                        <span>Google OAuth</span>
-                    </div>
-
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px;">
-                        <a href="https://github.com/Larissa-ladeira/Lista-Tarefas" target="_blank" class="btn-github">
-                            <i class="fa-brands fa-github"></i> Ver Código
-                        </a>
-                        <a href="http://lrtarefas.gamer.gd" target="_blank" class="btn-demo">
-                            🚀 Ver Projeto Online
-                        </a>
-                    </div>
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-    <!-- Projeto 9: PyFinanças -->
-<div class="projeto-flip" data-category="app">
-    <div class="projeto-inner">
-        <div class="projeto-frente">
-            <img src="imagem/pyfinancas.png" alt="PyFinanças" class="foto">
-            <div class="projeto-info">
-                <p class="periodo">2026</p> 
-                <h3 class="titulo">💰 PyFinanças - Controle Financeiro Pessoal</h3>
-                <p>Aplicação web full-stack para controle financeiro pessoal com dashboard, gestão de dívidas, investimentos e notificações push. Construído com React, TypeScript e Supabase.</p>
-                <details class="projeto-verso">
-                    <summary>Saiba mais....</summary>
-                    <div class="foto-PyFinancas">
-                        <img src="imagem/pyfinancas.png" alt="PyFinanças" class="foto-expandida">
-                        <img src="imagem/PyFinancas_Dashboard.png" alt="PyFinanças Dashboard" class="foto-expandida">
-                    </div>
-
-                    <p><strong>Plataforma completa para organização e planejamento financeiro:</strong></p>
-
-                    <p><strong>Dashboard Financeiro:</strong> Visão geral com receitas, despesas, saldo, patrimônio líquido e gráficos interativos (Recharts) para análise mensal e anual.</p>
-
-                    <p><strong>Gestão de Dívidas:</strong> Estratégias Bola de Neve (menor saldo) e Avalanche (maior juros) com simulador de liberdade financeira e previsão de quitação.</p>
-
-                    <p><strong>Carteira de Investimentos:</strong> Controle de ações, FIIs, CDBs e criptomoedas com acompanhamento de performance da carteira.</p>
-
-                    <p><strong>Controle de Gastos:</strong> Despesas mensais com orçamentos por categoria, transações recorrentes, lembretes de contas a pagar e calendário financeiro.</p>
-
-                    <p><strong>Notificações Push:</strong> Lembretes de contas a vencer via Firebase Cloud Messaging com Supabase Edge Functions.</p>
-
-                    <p><strong>Mobile Nativo:</strong> Compilação para Android via Capacitor, permitindo uso como aplicativo nativo no smartphone.</p>
-
-                    <p><strong>🛠️ Tecnologias Utilizadas:</strong></p>
-                    <div class="tech-tags">
-                        <span>React 19</span>
-                        <span>TypeScript</span>
-                        <span>Vite</span>
-                        <span>Tailwind CSS</span>
-                        <span>Supabase</span>
-                        <span>Recharts</span>
-                        <span>Capacitor</span>
-                        <span>FCM</span>
-                    </div>
-
-                    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px; justify-content: center;">
-                        <a href="https://github.com/Larissa-ladeira/PyFinancas" target="_blank" class="btn-github">
-                            <i class="fa-brands fa-github"></i> Ver Código
-                        </a>
-                        <a href="https://pyfinancas-1.onrender.com/" target="_blank" class="btn-demo">
-                            🚀 Ver Projeto Online
-                        </a>
-                        <a href="https://github.com/Larissa-ladeira/PyFinancas/raw/main/release/PyFinancas.apk" target="_blank" class="btn-demo" style="background:#16a34a;">
-                            📲 Baixar APK
-                        </a>
-                    </div>
-                </details>
-            </div>
-        </div>
-    </div>
-</div>
-
-    <div class="stack-nav">
-        <button class="stack-btn stack-prev" aria-label="Anterior">
-            <i class="fa-solid fa-chevron-left"></i>
-        </button>
-        <span class="stack-counter">1 / 10</span>
-        <button class="stack-btn stack-next" aria-label="Próximo">
-            <i class="fa-solid fa-chevron-right"></i>
-        </button>
-    </div>
-
-    </section>
-</main>
+        </section>
+    </main>
 
     <footer>
-        <p>Desenvolvido por <a href="https://github.com/Larissa-ladeira?tab=repositories" target="_blank">Larissa Ladeira</a> &copy; 2025</p>
+        <div class="wrap footer-inner">
+            <p>© <span id="year">2026</span> Larissa Ladeira — Analista e Desenvolvedora de Sistemas</p>
+        </div>
     </footer>
 
-<script src="script.js?v=11"></script>
+    <!-- ============================ MODAL DE PROJETO ============================ -->
+    <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <header class="modal-head">
+                <div class="modal-head-text">
+                    <p class="modal-meta" id="modal-meta"></p>
+                    <h3 id="modal-title"></h3>
+                </div>
+                <button class="modal-close" id="modal-close" type="button" aria-label="Fechar">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </header>
+
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </dialog>
+
+    <script src="script.js?v=24"></script>
 </body>
+</html>
