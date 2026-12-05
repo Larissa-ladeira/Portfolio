@@ -18,41 +18,29 @@ const modalMeta = document.getElementById('modal-meta');
 const modalBody = document.getElementById('modal-body');
 const modalClose = document.getElementById('modal-close');
 
-const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-
 function setTheme(theme) {
-  const isLight = theme === 'light';
-  body.classList.toggle('light-mode', isLight);
+  const isDark = theme === 'dark';
+  body.classList.toggle('dark-mode', isDark);
   if (themeIcon) {
-    themeIcon.classList.toggle('fa-sun', isLight);
-    themeIcon.classList.toggle('fa-moon', !isLight);
+    themeIcon.classList.toggle('fa-sun', isDark);
+    themeIcon.classList.toggle('fa-moon', !isDark);
   }
   localStorage.setItem('theme', theme);
 }
 
 function initTheme() {
   const saved = localStorage.getItem('theme');
-  if (saved) {
-    setTheme(saved);
-  } else {
-    setTheme(prefersDark.matches ? 'dark' : 'light');
-  }
+  setTheme(saved === 'dark' ? 'dark' : 'light');
 }
 
 initTheme();
 
 if (themeToggleBtn) {
   themeToggleBtn.addEventListener('click', () => {
-    const isLight = body.classList.contains('light-mode');
-    setTheme(isLight ? 'dark' : 'light');
+    const isDark = body.classList.contains('dark-mode');
+    setTheme(isDark ? 'light' : 'dark');
   });
 }
-
-prefersDark.addEventListener('change', (e) => {
-  if (!localStorage.getItem('theme')) {
-    setTheme(e.matches ? 'dark' : 'light');
-  }
-});
 
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
@@ -85,10 +73,13 @@ if (hamburger && navMenu) {
   });
 }
 
+const heroEl = document.querySelector('.hero');
+
 window.addEventListener('scroll', () => {
   const y = window.scrollY || document.documentElement.scrollTop;
   if (header) {
-    header.classList.toggle('scrolled', y > 8);
+    const threshold = heroEl ? heroEl.offsetHeight - 96 : 80;
+    header.classList.toggle('scrolled', y > Math.max(threshold, 80));
   }
   if (scrollProgress) {
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -132,6 +123,60 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
 revealEls.forEach((el) => revealObserver.observe(el));
+
+revealEls.forEach((el) => {
+  const siblings = Array.from(
+    el.parentElement.querySelectorAll(':scope > [data-reveal]')
+  );
+  const index = Math.max(0, siblings.indexOf(el));
+  el.style.setProperty('--reveal-delay', `${Math.min(index, 4) * 70}ms`);
+});
+
+const rotatingWord = document.querySelector('.rotating-word');
+if (rotatingWord) {
+  const words = (rotatingWord.dataset.words || rotatingWord.textContent)
+    .split(',')
+    .map((w) => w.trim())
+    .filter(Boolean);
+  let wordIndex = 0;
+
+  const renderWord = (word) => {
+    rotatingWord.innerHTML = '';
+    [...word].forEach((char, i) => {
+      const outer = document.createElement('span');
+      outer.className = 'rw-letter';
+      const inner = document.createElement('span');
+      inner.textContent = char === ' ' ? '\u00a0' : char;
+      inner.style.transitionDelay = `${i * 35}ms`;
+      outer.appendChild(inner);
+      rotatingWord.appendChild(outer);
+    });
+    requestAnimationFrame(() => {
+      rotatingWord
+        .querySelectorAll('.rw-letter > span')
+        .forEach((s) => s.classList.add('in'));
+    });
+  };
+
+  const animateOut = () => {
+    rotatingWord.querySelectorAll('.rw-letter > span').forEach((s) => {
+      s.classList.remove('in');
+      s.classList.add('out');
+    });
+  };
+
+  if (words.length) renderWord(words[0]);
+
+  if (words.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setInterval(() => {
+      animateOut();
+      setTimeout(() => {
+        wordIndex = (wordIndex + 1) % words.length;
+        renderWord(words[wordIndex]);
+      }, 430);
+    }, 2800);
+  }
+}
 
 function animateBars() {
   document.querySelectorAll('.progresso').forEach((bar) => {
