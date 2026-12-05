@@ -566,7 +566,7 @@ body.dark-mode header#site-header.scrolled {
 
 .hero-inner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   align-items: center;
   gap: clamp(2.5rem, 6vw, 5rem);
 }
@@ -830,7 +830,7 @@ body.dark-mode header#site-header.scrolled {
 
 .fc-2 {
   bottom: 10%;
-  right: -12%;
+  right: -3%;
 }
 
 @keyframes floatCard {
@@ -1018,7 +1018,7 @@ body.dark-mode header#site-header.scrolled {
 
 .skill-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: clamp(1rem, 2vw, 1.25rem);
 }
 
