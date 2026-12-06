@@ -633,6 +633,14 @@ body.dark-mode header#site-header.scrolled {
   color: transparent;
 }
 
+.hero-name {
+  display: block;
+}
+
+.hero-avatar {
+  display: none;
+}
+
 /* Palavra rotativa (efeito "SETORES" da Bemobi) */
 .hero-rotator {
   display: flex;
@@ -1884,8 +1892,30 @@ body.dark-mode .modal-meta {
     padding-top: 8rem;
   }
 
+  .hero-name {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.7rem, 3vw, 1.1rem);
+  }
+
   .hero-title {
-    font-size: clamp(3rem, 15vw, 5rem);
+    font-size: clamp(2.7rem, 13.5vw, 5rem);
+  }
+
+  .hero-avatar {
+    display: block;
+    flex: 0 0 auto;
+    width: clamp(58px, 17vw, 84px);
+    height: clamp(58px, 17vw, 84px);
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 2px solid rgba(152, 132, 255, 0.65);
+    box-shadow: 0 12px 34px -12px rgba(64, 15, 242, 0.9);
+  }
+
+  .hero-media .portrait {
+    display: none;
   }
 
   .hero-stats li {

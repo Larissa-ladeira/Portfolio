@@ -90,12 +90,13 @@ window.addEventListener('scroll', () => {
 
 const formacoes = [
   { periodo: '2024 — 2026', instituicao: 'Anhanguera', titulacao: 'Análise e Desenvolvimento de Sistemas', tipo: 'curso' },
+  { periodo: '2026', instituicao: 'DIO', titulacao: 'Bootcamp Full Stack: C#, Vue, Git/GitHub e Docker', tipo: 'bootcamp' },
   { periodo: '2024 — 2025', instituicao: 'Udemy', titulacao: 'Lógica de Programação', tipo: 'curso' },
   { periodo: '2021 — 2022', instituicao: 'Senac', titulacao: 'Pacote Office — Intermediário', tipo: 'curso' },
   { periodo: '2024 — 2025', instituicao: 'Curso em Vídeo', titulacao: 'MySQL', tipo: 'certificado' },
   { periodo: '2025 — 2025', instituicao: 'Curso em Vídeo', titulacao: 'HTML5 e CSS3', tipo: 'certificado' },
   { periodo: '2025 — 2026', instituicao: 'Curso em Vídeo', titulacao: 'JavaScript', tipo: 'certificado' },
-  { periodo: '2026 — Atualmente', instituicao: 'Udemy', titulacao: 'Python', tipo: 'curso' },
+  { periodo: '2026 — Concluído', instituicao: 'Udemy', titulacao: 'Python', tipo: 'curso' },
   { periodo: '2026 — Atualmente', instituicao: 'Udemy', titulacao: 'Power BI', tipo: 'curso' }
 ];
 
@@ -112,7 +113,9 @@ if (timelineEl) {
   `).join('');
 }
 
-const revealEls = document.querySelectorAll('[data-reveal]');
+const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+const formationRevealEls = revealEls.filter((el) => el.closest('#formacao'));
+
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
@@ -122,7 +125,17 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-revealEls.forEach((el) => revealObserver.observe(el));
+revealEls.forEach((el) => {
+  if (!formationRevealEls.includes(el)) revealObserver.observe(el);
+});
+
+const formationObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    entry.target.classList.toggle('reveal-visible', entry.isIntersecting);
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+formationRevealEls.forEach((el) => formationObserver.observe(el));
 
 revealEls.forEach((el) => {
   const siblings = Array.from(
